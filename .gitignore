@@ -1,3 +1,41 @@
-*
-!data/
-!.gitignore
+# Laravel specific
+/vendor
+/node_modules
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+/storage/*.key
+/storage/pail
+/public/hot
+/public/storage
+/public/build
+Homestead.json
+Homestead.yaml
+
+# IDE
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.zed
+/.phpactor.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Cache
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+!/storage/framework/.gitkeep
+
+# Backups (optional - comment out if you want to backup database files)
+/backups
+/database/backups
